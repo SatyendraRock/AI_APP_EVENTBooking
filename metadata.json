@@ -1,0 +1,6 @@
+{
+  "name": "NeonOasis Festival",
+  "description": "Vibrant neon-infused official California electronic music festival app featuring artist lineup, schedule, ticketing, interactive parking map, and exclusive offers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
